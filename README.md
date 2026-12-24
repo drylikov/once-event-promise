@@ -1,10 +1,20 @@
 # @drylikov/once-event-promise
 
 
-[[https://github.com/drylikov/once-event-promise/actions/workflows/ci.yml/badge.svg]](https://github.com/drylikov/once-event-promise/actions/workflows/ci.yml)
-[[https://img.shields.io/badge/License-MIT-yellow.svg]](https://github.com/drylikov/once-event-promise/blob/main/LICENSE)
-[[https://img.shields.io/badge/TypeScript-Ready-blue.svg]](https://www.typescriptlang.org/)
-[[https://img.shields.io/npm/v/@drylikov/once-event-promise.svg]](https://www.npmjs.com/package/@drylikov/once-event-promise)
+<p>
+  <a href="https://github.com/drylikov/once-event-promise/actions/workflows/ci.yml">
+    <img src="https://github.com/drylikov/once-event-promise/actions/workflows/ci.yml/badge.svg" alt="CI" />
+  </a>
+  <a href="https://github.com/drylikov/once-event-promise/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" />
+  </a>
+  <a href="https://www.typescriptlang.org/">
+    <img src="https://img.shields.io/badge/TypeScript-Ready-blue.svg" alt="TypeScript" />
+  </a>
+  <a href="https://www.npmjs.com/package/@drylikov/once-event-promise">
+    <img src="https://img.shields.io/npm/v/@drylikov/once-event-promise.svg" alt="npm version" />
+  </a>
+</p>
 
 
 ### Creates a Promise that waits for a single event
