@@ -117,9 +117,9 @@ const barPromise = once(emitter, 'bar');
 
 - `signal` - `AbortSignal` instance to unbind event handlers before the Promise has been fulfilled.
 
-  ## Contributing
+## Contributing
 
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines on how to contribute.
 
 ## License
 
