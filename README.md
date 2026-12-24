@@ -112,4 +112,4 @@ const barPromise = once(emitter, 'bar');
 
 ## License
 
-MIT © [Denis Rylikov](https://github.com/drylikov)
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
