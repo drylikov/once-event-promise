@@ -11,9 +11,6 @@
   <a href="https://www.typescriptlang.org/">
     <img src="https://img.shields.io/badge/TypeScript-Ready-blue.svg" alt="TypeScript" />
   </a>
-  <a href="https://www.npmjs.com/package/@drylikov/once-event-promise">
-    <img src="https://img.shields.io/npm/v/@drylikov/once-event-promise.svg" alt="npm version" />
-  </a>
 </p>
 
 
