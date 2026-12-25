@@ -6,7 +6,6 @@
 
 
 
-
 # @drylikov/once-event-promise
 
 
