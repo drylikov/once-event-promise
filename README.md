@@ -1,4 +1,3 @@
-
 # @drylikov/once-event-promise
 
 
