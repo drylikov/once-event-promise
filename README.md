@@ -12,7 +12,6 @@
 
 
 
-
 # @drylikov/once-event-promise
 
 
