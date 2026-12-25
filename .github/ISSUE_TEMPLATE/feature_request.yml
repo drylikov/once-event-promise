@@ -1,0 +1,18 @@
+name: Feature Request
+description: Suggest an improvement or new feature for @drylikov/once-event-promise
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: Describe the problem or limitation this feature would solve.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the behavior or API you would like to see.
+    validations:
+      required: true
