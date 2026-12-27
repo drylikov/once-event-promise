@@ -1,4 +1,4 @@
-# @drylikov/once-event-promise
+# Once event promise
 
 
 <p>
