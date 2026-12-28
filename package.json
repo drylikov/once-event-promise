@@ -49,7 +49,7 @@
   "devDependencies": {
     "@changesets/cli": "^2.29.8",
     "@types/jest": "^27.0.2",
-    "@types/node": "^12.12.11",
+    "@types/node": "^26.6.12",
     "abort-controller": "^3.0.0",
     "jest": "^27.2.1",
     "rimraf": "^3.0.0",
